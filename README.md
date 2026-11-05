@@ -4,18 +4,22 @@ Binary Swift Package Manager distribution for the BigoADS iOS SDK. This reposito
 
 ## Release
 
-`6.1.0` distributes the production BigoADS iOS SDK `6.1.0` (build 104).
+`6.2.0` distributes the production BigoADS iOS SDK `6.2.0` (build 107).
+
+## Release notes
+
+- Optimization: Optimized the ad loading process.
+- Fix: Improved audio playback control for ad creatives.
 
 ## Requirements
 
 - iOS 12.0 or later.
 - A toolchain supporting Swift tools 5.9 or later.
-- Package integration was verified with Xcode 27.0 using an iOS 15 validation host. The distributed SDK retains its iOS 12.0 minimum; this check does not replace testing on older iOS versions or toolchains.
 
 ## Add with Xcode
 
 1. Add package dependency `https://github.com/bigo-ads/BigoADS-Swift-Package.git`.
-2. Select **Exact Version** and enter `6.1.0`.
+2. Select **Exact Version** and enter `6.2.0`.
 3. Add the `BigoADS` product to the app target.
 4. Add `-ObjC` and `-lc++` to the app target Other Linker Flags, preserving `$(inherited)`.
 
@@ -23,8 +27,8 @@ Use either CocoaPods or SPM for BigoADS in a single app, not both. The SDK remai
 
 ## Binary artifact
 
-- SDK: `6.1.0` / version code `60100`
-- ZIP: [BigoADS_60100_104.zip](https://static-fed-oss.adsbigo.com/bigoads-framework/BigoADS_60100_104.zip)
-- SHA-256: `8b4074fa4b54940bafb279303120c60098b497271063e7bf23324166973625e8`
+- SDK: `6.2.0` / version code `60200`
+- ZIP: [BigoADS_60200_107.zip](https://static-fed-oss.adsbigo.com/bigoads-framework/BigoADS_60200_107.zip)
+- SHA-256: `7f2ad6c89275308ceb74702fe29a5b29ecd2a2a33a3ead7bd5e041952d2c1fe9`
 
 Published tags and ZIP files must not be overwritten. Further validation builds use a new prerelease version and artifact URL.
